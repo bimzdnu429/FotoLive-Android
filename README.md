@@ -13,6 +13,9 @@ Aplikasi kamera dan editor **Motion Photo (Live Photo)** ringan untuk Android de
 - **Cek Update Otomatis** — Deteksi versi terbaru melalui **GitHub Releases** langsung dari menu **Setelan**.
 - **Dua Bahasa** — Mendukung **Bahasa Indonesia (ID)** dan **English (EN)**.
 
+## Virus Total 0/67
+https://www.virustotal.com/gui/file/ba8a8d60a7657260cac6a3594a54de8aaae28ea7a84247a4e57d50b949a1668e/detection
+
 ## Persyaratan
 
 - Android **10 (API 29)** atau lebih baru.
